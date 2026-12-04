@@ -2,7 +2,7 @@
 
 > Do dado bruto à pergunta de negócio: um laboratório reproduzível de SQL sobre um e-commerce 100% fictício.
 
-[![CI](https://github.com/matheuspalma91-beep/sql-commerce-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/matheuspalma91-beep/sql-commerce-lab/actions/workflows/ci.yml)
+[![CI](https://github.com/matpalma/sql-commerce-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/matpalma/sql-commerce-lab/actions/workflows/ci.yml)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-242424)](LICENSE)
 ![SQLite](https://img.shields.io/badge/SQL-SQLite-242424)
 
@@ -104,7 +104,7 @@ test/          integridade do dataset e regras analíticas
 Pré-requisito: Node.js 22.13 ou superior.
 
 ```bash
-git clone https://github.com/matheuspalma91-beep/sql-commerce-lab.git
+git clone https://github.com/matpalma/sql-commerce-lab.git
 cd sql-commerce-lab
 npm ci
 npm run check
@@ -161,5 +161,5 @@ SQL Commerce Lab is a reproducible SQLite study built around five business quest
 
 ## Licença
 
-Código distribuído sob a [licença MIT](LICENSE). Perfil: [@matheuspalma91-beep](https://github.com/matheuspalma91-beep).
+Código distribuído sob a [licença MIT](LICENSE). Perfil: [@matpalma](https://github.com/matpalma).
 
